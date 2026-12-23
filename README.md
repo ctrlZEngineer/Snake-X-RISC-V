@@ -30,7 +30,7 @@
 | `Snake_X_RISCV.asm` | Optimized pure RV32I assembly implementation for RARS 1.6 (16×8 grid, ring buffer, `occ_grid`, input validation, deterministic seed `42`). |
 | `Snake_Baseline.asm` | Unoptimized RV32IM O(L) baseline (linear array shift, linear collision/overlap scan, `mul` indexing, `rem` wrap-around, seed `42`). |
 | `hardware/Snake_X_RISCV_ESP32C3/Snake_X_RISCV_ESP32C3.ino` | Standalone Arduino/C++ port for the ESP32-C3 Super Mini matching the grid, enum, speed, level, and barrier logic of `Snake_X_RISCV.asm`. |
-| `NUM-BSCS-2025-02_AdeelAhmadSubhani_COAL_DesignProjectReport.pdf` | Final IEEE two-column Semester Design Project Report covering CCP analysis (C1–C9), design, RARS 1.6 benchmarks, hardware demonstration, and execution evidence. |
+| `DesignProjectReport.pdf` | Final IEEE two-column Semester Design Project Report covering CCP analysis (C1–C9), design, RARS 1.6 benchmarks, hardware demonstration, and execution evidence. |
 
 ---
 
